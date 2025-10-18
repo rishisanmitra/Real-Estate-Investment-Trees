@@ -1,0 +1,63 @@
+> conf_matrix_rpart
+Confusion Matrix and Statistics
+
+          Reference
+Prediction    0    1
+         0 1490   78
+         1   31  141
+                                          
+               Accuracy : 0.9374          
+                 95% CI : (0.9249, 0.9483)
+    No Information Rate : 0.8741          
+    P-Value [Acc > NIR] : < 2.2e-16       
+                                          
+                  Kappa : 0.6865          
+                                          
+ Mcnemar's Test P-Value : 1.053e-05       
+                                          
+            Sensitivity : 0.64384         
+            Specificity : 0.97962         
+         Pos Pred Value : 0.81977         
+         Neg Pred Value : 0.95026         
+             Prevalence : 0.12586         
+         Detection Rate : 0.08103         
+   Detection Prevalence : 0.09885         
+      Balanced Accuracy : 0.81173         
+                                          
+       'Positive' Class : 1               
+                                          
+
+
+
+
+
+
+
+> conf_matrix_c50
+Confusion Matrix and Statistics
+
+          Reference
+Prediction    0    1
+         0 1483   69
+         1   38  150
+                                          
+               Accuracy : 0.9385          
+                 95% CI : (0.9262, 0.9493)
+    No Information Rate : 0.8741          
+    P-Value [Acc > NIR] : < 2.2e-16       
+                                          
+                  Kappa : 0.7025          
+                                          
+ Mcnemar's Test P-Value : 0.003729        
+                                          
+            Sensitivity : 0.68493         
+            Specificity : 0.97502         
+         Pos Pred Value : 0.79787         
+         Neg Pred Value : 0.95554         
+             Prevalence : 0.12586         
+         Detection Rate : 0.08621         
+   Detection Prevalence : 0.10805         
+      Balanced Accuracy : 0.82997         
+                                          
+       'Positive' Class : 1               
+                                       
